@@ -1,0 +1,12 @@
+{
+  "name": "cockpit",
+  "displayName": "Antigravity Cockpit",
+  "version": "1.4.0",
+  "description": "Native sidebar command center for Antigravity: live 5h/weekly quota gauges (Gemini vs Claude & GPT), Smart Quota Coach, Git diff & safety checkpoints, parallel subagent tasks, and hook logs.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Cockpit panel in the right sidebar",
+    "Add the current sprint tasks to Cockpit",
+    "Check my 5h quota and current Git status"
+  ]
+}
